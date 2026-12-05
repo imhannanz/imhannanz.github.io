@@ -443,20 +443,162 @@
 
     <section id="certifications">
       <div class="grid-2">
-        <div class="card">
-          <h2 class="section-title">Certifications</h2>
-          <div class="certificate-list">
-            <div class="certificate-item">
-              <h3>University English Proficiency Certificate</h3>
-              <p>Will be listed here with details or proof later.</p>
-            </div>
-            <div class="certificate-item">
-              <h3>Workshops & Training</h3>
-              <p>Academic, leadership and professional development records can be added here.</p>
-            </div>
-          </div>
-        </div>
+       
+<div class="card" style="grid-column:1/-1;">
+  <h2 class="section-title">Certifications &amp; Professional Development</h2>
 
+  <style>
+    .cert-gallery {
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:16px;
+    }
+    .cert-box {
+      padding:20px;
+      border:1px solid #dedbd4;
+      border-radius:12px;
+      background:#faf9f6;
+      transition:transform .2s, box-shadow .2s;
+    }
+    .cert-box:hover {
+      transform:translateY(-3px);
+      box-shadow:0 6px 18px rgba(0,0,0,.08);
+    }
+    .cert-box h3 {
+      font-family:Georgia,serif;
+      margin-bottom:8px;
+      font-size:19px;
+    }
+    .cert-box p {
+      font-size:14px;
+      margin-bottom:12px;
+    }
+    .cert-link {
+      display:inline-block;
+      color:#fff;
+      background:#29313d;
+      padding:8px 14px;
+      border-radius:6px;
+      text-decoration:none;
+      font-size:13px;
+    }
+    .cert-filters {
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      margin:18px 0 24px;
+    }
+    .cert-filters button {
+      padding:8px 14px;
+      border:1px solid #d6d3cd;
+      border-radius:20px;
+      background:#efede8;
+      cursor:pointer;
+      color:#29313d;
+    }
+    .cert-filters button.active {
+      background:#29313d;
+      color:white;
+    }
+    @media(max-width:700px) {
+      .cert-gallery {
+        grid-template-columns:1fr;
+      }
+    }
+  </style>
+
+  <p>Selected academic courses and professional development credentials.</p>
+
+  <div class="cert-filters">
+    <button class="active" onclick="filterCerts('all',this)">All</button>
+    <button onclick="filterCerts('law',this)">Diplomacy &amp; Law</button>
+    <button onclick="filterCerts('development',this)">Environment &amp; Development</button>
+    <button onclick="filterCerts('skills',this)">Professional Skills</button>
+  </div>
+
+  <div class="cert-gallery">
+
+    <article class="cert-box" data-category="development law">
+      <h3>Diploma on International Environmental Law and Governance</h3>
+      <p>InforMEA | Online Learning Path</p>
+      <a class="cert-link" href="environmental-law.pdf.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+    </article>
+
+    <article class="cert-box" data-category="law">
+      <h3>International Organizations Management</h3>
+      <p>University of Geneva | 2024</p>
+      <a class="cert-link" href="international-organizations.pdf.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+    </article>
+
+    <article class="cert-box" data-category="law">
+      <h3>International Law in Action: A Guide to the International Courts and Tribunals in The Hague</h3>
+      <p>Leiden University | 2024</p>
+      <a class="cert-link" href="International%20Law.pdf.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+    </article>
+
+    <article class="cert-box" data-category="law">
+      <h3>Global Diplomacy – Diplomacy in the Modern World</h3>
+      <p>University of London &amp; SOAS | 2023</p>
+      <a class="cert-link" href="global-diplomacy.pdf.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+    </article>
+
+    <article class="cert-box" data-category="law">
+      <h3>Promoting and Protecting Human Rights: A Global Overview</h3>
+      <p>Global Campus of Human Rights | 2023</p>
+      <a class="cert-link" href="human-rights.pdf.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+    </article>
+
+    <article class="cert-box" data-category="development">
+      <h3>Introduction to FAO's Damage and Loss Assessment Methodology</h3>
+      <p>Food and Agriculture Organization of the United Nations | 2026</p>
+      <a class="cert-link" href="fao-damage-assessment.pdf.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+    </article>
+
+    <article class="cert-box" data-category="development">
+      <h3>Specialized Module on Cities and Climate Change</h3>
+      <p>UNITAR, UN CC:Learn &amp; UN-Habitat | 2023</p>
+      <a class="cert-link" href="cities-climate-change.pdf.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+    </article>
+
+    <article class="cert-box" data-category="development">
+      <h3>Agriculture, Economics and Nature</h3>
+      <p>University of Western Australia | 2023</p>
+      <a class="cert-link" href="agriculture-economics.pdf.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+    </article>
+
+    <article class="cert-box" data-category="development">
+      <h3>International Trade</h3>
+      <p>Marginal Revolution University | 2023</p>
+      <a class="cert-link" href="international-trade.pdf.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+    </article>
+
+    <article class="cert-box" data-category="skills">
+      <h3>One Million Prompters</h3>
+      <p>Dubai Future Foundation &amp; Dubai Centre for Artificial Intelligence</p>
+      <a class="cert-link" href="ai-prompt-engineering.pdf.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+    </article>
+
+    <article class="cert-box" data-category="skills">
+      <h3>Public Relations</h3>
+      <p>Saylor Academy | 2023</p>
+      <a class="cert-link" href="public-relations.pdf.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+    </article>
+  </div>
+  <script>
+    function filterCerts(category, button) {
+      document.querySelectorAll('.cert-box').forEach(function(card) {
+        card.style.display =
+          category === 'all' ||
+          card.dataset.category.split(' ').includes(category)
+          ? '' : 'none';
+      });
+      document.querySelectorAll('.cert-filters button').forEach(function(btn) {
+        btn.classList.remove('active');
+      });
+      button.classList.add('active');
+    }
+  </script>
+</div>
         <div class="card" id="contact">
           <h2 class="section-title">Contact</h2>
           <div class="contact-list">
