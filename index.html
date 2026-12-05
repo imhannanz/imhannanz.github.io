@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hannan Zafar | Academic Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f5;
+      color: #1f1f1f;
+      line-height: 1.7;
+    }
+
+    h1, h2, h3, .logo {
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1150px;
+      margin: auto;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(247, 247, 245, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #e4e4df;
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: #111;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 15px;
+    }
+
+    .nav-links a {
+      color: #444;
+      transition: 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #000;
+    }
+
+    .hero {
+      padding: 90px 0 55px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 24px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e8e8e3;
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.07);
+    }
+
+    .hero-left h1 {
+      font-size: 52px;
+      line-height: 1.1;
+      margin-bottom: 12px;
+      color: #111;
+    }
+
+    .subtitle {
+      font-size: 20px;
+      color: #444;
+      margin-bottom: 18px;
+      font-weight: 600;
+    }
+
+    .intro {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 24px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .btn-primary {
+      background: #151515;
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: #000;
+    }
+
+    .btn-secondary {
+      background: #efefeb;
+      color: #1f1f1f;
+    }
+
+    .btn-secondary:hover {
+      background: #e5e5de;
+    }
+
+    .mini-info {
+      display: grid;
+      gap: 16px;
+    }
+
+    .mini-box h3 {
+      font-size: 17px;
+      margin-bottom: 6px;
+      color: #111;
+    }
+
+    .mini-box p {
+      font-size: 15px;
+      color: #555;
+    }
+
+    section {
+      padding: 18px 0 26px;
+    }
+
+    .section-title {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #111;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .timeline-item {
+      border-left: 2px solid #d7d7cf;
+      padding-left: 16px;
+      margin-bottom: 20px;
+    }
+
+    .timeline-item h3 {
+      font-size: 19px;
+      margin-bottom: 4px;
+      color: #111;
+    }
+
+    .timeline-item span {
+      display: inline-block;
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 6px;
+    }
+
+    .timeline-item p {
+      color: #555;
+      font-size: 15px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      background: #f1f1ed;
+      color: #333;
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      border: 1px solid #e2e2dc;
+    }
+
+    .certificate-list,
+    .contact-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .certificate-item,
+    .contact-item {
+      background: #fcfcfa;
+      border: 1px solid #ecece6;
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .certificate-item h3,
+    .contact-item h3 {
+      font-size: 18px;
+      margin-bottom: 6px;
+      color: #111;
+    }
+
+    .certificate-item p,
+    .contact-item p {
+      font-size: 15px;
+      color: #555;
+    }
+
+    footer {
+      margin-top: 30px;
+      padding: 30px 0 40px;
+      text-align: center;
+      color: #666;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-left h1 {
+        font-size: 40px;
+      }
+
+      .nav-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links {
+        gap: 12px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding-top: 60px;
+      }
+
+      .hero-left h1 {
+        font-size: 34px;
+      }
+
+      .section-title {
+        font-size: 28px;
+      }
+
+      .card {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <div class="logo">Hannan Zafar</div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="card hero-left">
+        <h1>Hannan Zafar</h1>
+        <p class="subtitle">International Relations Graduate</p>
+        <p class="intro">
+          International Relations graduate with an interdisciplinary academic background in
+          international affairs, global governance, public policy, international political economy,
+          and sustainable development.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">Contact Me</a>
+          <a href="#research" class="btn btn-secondary">View Research Interests</a>
+        </div>
+      </div>
+
+      <div class="card mini-info">
+        <div class="mini-box">
+          <h3>Location</h3>
+          <p>Mirpur, Azad Jammu & Kashmir, Pakistan</p>
+        </div>
+        <div class="mini-box">
+          <h3>Academic Focus</h3>
+          <p>Foreign Policy, Global Governance, Public Policy, Climate Governance</p>
+        </div>
+        <div class="mini-box">
+          <h3>Professional Interests</h3>
+          <p>Research, Policy Analysis, Development, Diplomacy, Humanitarian Affairs</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="about">
+      <div class="card">
+        <h2 class="section-title">About</h2>
+        <p>
+          I am an International Relations graduate with strong academic interest in international
+          affairs, governance, diplomacy, public policy, sustainable development and peace-related
+          issues. My work and learning experiences reflect a growing commitment to research,
+          community engagement and policy-oriented analysis.
+        </p>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="card">
+        <h2 class="section-title">Education</h2>
+        <div class="timeline-item">
+          <h3>BS International Relations</h3>
+          <span>2022–2026</span>
+          <p>Mirpur University of Science and Technology (MUST), Mirpur, AJK</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="grid-2">
+        <div class="card">
+          <h2 class="section-title">Professional Experience</h2>
+
+          <div class="timeline-item">
+            <h3>PIGER Internship</h3>
+            <span>Current</span>
+            <p>Research and policy writing with focus on analytical and issue-based work.</p>
+          </div>
+
+          <div class="timeline-item">
+            <h3>FAO Pakistan — WFF Youth Voices Campaign</h3>
+            <span>Volunteer Assignment</span>
+            <p>Content creation and digital contribution for social media outreach activities.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="section-title">Volunteer & Leadership</h2>
+
+          <div class="timeline-item">
+            <h3>AL SHAMIL — Co-Founder</h3>
+            <span>Since 2023</span>
+            <p>Youth development, community welfare, awareness initiatives and coordination.</p>
+          </div>
+
+          <div class="timeline-item">
+            <h3>Alkhidmat Foundation — Volunteer</h3>
+            <span>Experience over 1 year</span>
+            <p>Community welfare and humanitarian support activities.</p>
+          </div>
+
+          <div class="timeline-item">
+            <h3>Kaar-e-Kamal — Volunteer</h3>
+            <span>3 months</span>
+            <p>Community service and social welfare engagement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="research">
+      <div class="card">
+        <h2 class="section-title">Research Interests</h2>
+        <div class="tags">
+          <span class="tag">International Relations</span>
+          <span class="tag">Foreign Policy</span>
+          <span class="tag">Global Governance</span>
+          <span class="tag">Public Policy</span>
+          <span class="tag">International Political Economy</span>
+          <span class="tag">Climate Governance</span>
+          <span class="tag">Human Rights</span>
+          <span class="tag">Sustainable Development</span>
+          <span class="tag">Peace and Conflict Studies</span>
+          <span class="tag">Diplomacy</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <div class="grid-2">
+        <div class="card">
+          <h2 class="section-title">Certifications</h2>
+          <div class="certificate-list">
+            <div class="certificate-item">
+              <h3>University English Proficiency Certificate</h3>
+              <p>Will be listed here with details or proof later.</p>
+            </div>
+            <div class="certificate-item">
+              <h3>Workshops & Training</h3>
+              <p>Academic, leadership and professional development records can be added here.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="contact">
+          <h2 class="section-title">Contact</h2>
+          <div class="contact-list">
+            <div class="contact-item">
+              <h3>Name</h3>
+              <p>Hannan Zafar</p>
+            </div>
+            <div class="contact-item">
+              <h3>Email</h3>
+              <p>your-email@example.com</p>
+            </div>
+            <div class="contact-item">
+              <h3>LinkedIn</h3>
+              <p>Add your LinkedIn profile link here later.</p>
+            </div>
+            <div class="contact-item">
+              <h3>CV</h3>
+              <p>A downloadable CV link can be added here in the next step.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Hannan Zafar | Academic Portfolio</p>
+    </div>
+  </footer>
+
+</body>
+</html>
