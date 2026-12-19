@@ -153,6 +153,13 @@ html[data-theme=dark] .network-controls button[aria-pressed=true]{background:#df
 @media(max-width:560px){.agenda-panel,.network-panel{padding:16px}.agenda-grid{grid-template-columns:1fr;gap:0}.agenda-item{padding:12px 0}.network-visual{padding:4px 4px 0}.network-controls button{font-size:.74rem;padding:8px 9px}.network-map{min-height:130px}.nav-shell{column-gap:5px}}
 @media print{.agenda-panel,.network-panel{background:white!important;color:#142b3b!important;padding:10px;break-inside:avoid}.network-visual,.network-controls{display:none!important}.network-country[hidden]{display:block!important}.agenda-item h4,.network-country h4{color:#142b3b!important}}
 
+
+/* Readable diplomatic accent text in both themes */
+@media screen {
+.section-no,.index-number,.institution-mark,.agenda-index{color:#705a30}
+html[data-theme=dark] .section-no,html[data-theme=dark] .index-number,html[data-theme=dark] .institution-mark,html[data-theme=dark] .agenda-index{color:#e0c58c}
+html[data-theme=dark] main .text-link:hover{color:#f2d99f}
+}
 </style>
 <meta name="google-site-verification" content="iNWMJLmvDcDVJokEojldlh8JhzWOx1KpVd_p7qPpgJw" />
 </head>
