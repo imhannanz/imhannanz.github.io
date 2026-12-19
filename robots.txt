@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://imhannanz.github.io/sitemap.xml
