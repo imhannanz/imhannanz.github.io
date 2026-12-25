@@ -258,6 +258,79 @@ html[data-theme=dark] .filter[aria-pressed=true],html[data-theme=dark] .library-
 .hero-meta p:last-child {font-size:.9rem}
 }
 }
+
+/* Refined responsive navigation and editorial desktop layout */
+@media screen {
+.site-header .nav-shell{position:relative}
+.site-header .nav-links a{display:block;padding:8px 0;border-bottom:2px solid transparent}
+.site-header .nav-links a:hover,.site-header .nav-links a[aria-current="location"]{border-bottom-color:var(--navy);color:var(--ink)}
+.site-header .mobile-menu .menu-cross{display:none}
+.site-header .mobile-menu[aria-expanded=true] .menu-bars{display:none}
+.site-header .mobile-menu[aria-expanded=true] .menu-cross{display:block}
+.cv-short{display:none}
+.site-header .nav-cv,.site-header .theme-switch{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:40px;white-space:nowrap}
+.site-header .nav-cv{font-weight:650}
+.hero h1{letter-spacing:-.057em;text-wrap:balance}
+.hero-meta{border-left:2px solid var(--line)}
+@media(min-width:960px){
+ html{scroll-padding-top:120px}
+ .site-header .nav-shell{max-width:1400px;width:calc(100% - 72px);display:flex;flex-wrap:wrap;gap:6px 24px;min-height:0;padding:14px 0 0}
+ .site-header .brand{order:0}
+ .site-header .brand-caption{display:block}
+ .site-header .nav-cv{order:1;margin-left:auto}
+ .site-header .theme-switch{order:2}
+ .site-header .mobile-menu:not([hidden]){display:none}
+ .site-header .nav-links,.site-header .nav-links.menu-collapsed{display:flex;order:3;flex:0 0 100%;gap:clamp(16px,2.7vw,36px);justify-content:space-between;padding:4px 0 0;overflow:visible;flex-wrap:nowrap;border-top:1px solid var(--line)}
+ .site-header .nav-links a{font-size:.86rem;padding:10px 0 12px}
+ .hero-layout{grid-template-columns:minmax(0,1.5fr) minmax(0,.8fr);gap:clamp(38px,6vw,100px);padding-block:clamp(75px,8vw,110px);align-items:center}
+ .hero h1{font-size:clamp(4.2rem,7.1vw,6.8rem);line-height:.99}
+ .hero .eyebrow{font-size:.76rem}
+ .hero-sub{font-size:clamp(1.4rem,2vw,1.8rem)}
+ .hero-intro{font-size:1rem;line-height:1.85;max-width:55ch}
+ .hero-meta{padding:26px 30px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--navy)}
+ .hero-meta p:last-child{font-size:1rem}
+ .achievement-strip{padding-block:26px}
+ .section{padding-block:60px}
+ .section-heading h2{font-size:clamp(2.3rem,3.6vw,3.2rem)}
+}
+@media(min-width:1400px){
+ html{scroll-padding-top:88px}
+ .site-header .nav-shell{flex-wrap:nowrap;min-height:76px;padding:0;gap:clamp(14px,1.8vw,30px)}
+ .site-header .nav-links,.site-header .nav-links.menu-collapsed{order:1;flex:1 1 auto;gap:clamp(12px,1.5vw,24px);justify-content:center;padding:0;border-top:0}
+ .site-header .nav-links a{font-size:.82rem;padding:10px 0}
+ .site-header .nav-cv{order:2;margin-left:0}
+ .site-header .theme-switch{order:3}
+}
+@media(max-width:959px){
+ html{scroll-padding-top:82px}
+ .site-header .nav-shell{display:flex;flex-wrap:nowrap;align-items:center;gap:8px;min-height:66px;padding:10px 0;overflow:visible}
+ .site-header .brand{order:0;flex:1 1 auto;min-width:0}
+ .site-header .brand-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .site-header .nav-cv{order:1;margin:0}
+ .site-header .theme-switch{order:2}
+ .site-header .mobile-menu:not([hidden]){order:3;display:inline-flex;align-items:center;justify-content:center;flex:0 0 40px;height:40px;padding:0;border:1px solid var(--line);color:var(--ink);background:transparent}
+ .site-header .nav-links{display:flex;position:absolute;top:100%;right:0;left:0;z-index:60;flex-wrap:wrap;gap:0;padding:8px 14px;background:var(--paper);border:1px solid var(--line);box-shadow:0 10px 26px #253d501f;max-height:calc(100vh - 100px);overflow:auto}
+ .site-header .nav-links.menu-collapsed{display:none}
+ .site-header .nav-links.menu-open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+ .site-header .nav-links a{font-size:.94rem;padding:12px 4px;border-bottom:1px solid var(--line)}
+ .site-header .nav-links a[aria-current="location"]{font-weight:650}
+}
+@media(max-width:560px){
+ .site-header .nav-shell{width:calc(100% - 28px);gap:6px}
+ .site-header .brand{gap:7px}
+ .site-header .brand-name{font-size:1rem}
+ .site-header .monogram{width:30px;height:30px;font-size:15px;flex:0 0 30px}
+ .site-header .nav-cv,.site-header .theme-switch{font-size:.75rem;padding:7px 9px;min-height:40px}
+ .cv-full{display:none}.cv-short{display:inline}
+ .site-header .theme-switch{min-width:40px;padding:7px;font-size:1rem}
+ .site-header #theme-label{display:none}
+ .hero-meta{border-left:0}
+}
+@media(max-width:350px){
+ .site-header .brand-name{font-size:.88rem}
+ .site-header .nav-shell{gap:4px}
+}
+}
 </style>
 <meta name="google-site-verification" content="iNWMJLmvDcDVJokEojldlh8JhzWOx1KpVd_p7qPpgJw" />
 </head>
@@ -266,9 +339,9 @@ html[data-theme=dark] .filter[aria-pressed=true],html[data-theme=dark] .library-
 <header class="site-header">
 <nav class="wrap nav-shell" aria-label="Main navigation">
 <a class="brand" href="#top"><span class="monogram" aria-hidden="true">HZ</span><span class="brand-name">Hannan Zafar<span class="brand-caption">Academic portfolio</span></span></a>
-<button type="button" class="mobile-menu" id="mobile-menu" aria-expanded="false" aria-controls="main-nav" hidden>Menu <span aria-hidden="true">☰</span></button><ul class="nav-links" id="main-nav">
+<button type="button" class="mobile-menu" id="mobile-menu" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav" hidden><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path class="menu-bars" d="M4 6h16M4 12h16M4 18h16"/><path class="menu-cross" d="m6 6 12 12M18 6 6 18"/></svg></button><ul class="nav-links" id="main-nav">
 <li><a href="#about">About</a></li><li><a href="#research">Research</a></li><li><a href="#education">Education</a></li><li><a href="#experience">Experience</a></li><li><a href="#certifications">Credentials</a></li><li><a href="#institutions">Institutions</a></li><li><a href="#workshops">Workshops</a></li><li><a href="#contact">Contact</a></li>
-</ul><a class="nav-cv" href="Hannan_Zafar_CV_2026_Updated.pdf" download="Hannan-Zafar-CV.pdf">Download CV ↓</a>
+</ul><a class="nav-cv" href="Hannan_Zafar_CV_2026_Updated.pdf" download="Hannan-Zafar-CV.pdf" aria-label="Download CV"><span class="cv-full">Download CV</span><span class="cv-short" aria-hidden="true">CV</span> <span aria-hidden="true">↓</span></a>
 <button type="button" class="theme-switch" id="theme-switch" aria-label="Switch to dark mode" aria-pressed="false" hidden><span aria-hidden="true">◐</span> <span id="theme-label">Dark</span></button>
 </nav><div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
 </header>
@@ -424,9 +497,29 @@ if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches&&'Intersection
 
 <script>
 (function(){
-const menu=document.getElementById('mobile-menu'),nav=document.getElementById('main-nav'),media=window.matchMedia('(max-width:1240px)');
-function close(){nav.classList.toggle('menu-collapsed',media.matches);menu.setAttribute('aria-expanded','false');}
-menu.hidden=false;close();menu.addEventListener('click',()=>{let open=menu.getAttribute('aria-expanded')==='true';menu.setAttribute('aria-expanded',String(!open));nav.classList.toggle('menu-collapsed',open);});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));if(media.addEventListener)media.addEventListener('change',close);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){close();menu.focus();}});
+const menu=document.getElementById('mobile-menu'),nav=document.getElementById('main-nav'),media=window.matchMedia('(max-width:959px)'),header=document.querySelector('.site-header');
+if(menu&&nav&&header){
+ const links=Array.from(nav.querySelectorAll('a[href^="#"]'));
+ function setMenu(open){
+   open=media.matches&&open;
+   menu.setAttribute('aria-expanded',String(open));
+   menu.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');
+   nav.classList.toggle('menu-collapsed',media.matches&&!open);
+   nav.classList.toggle('menu-open',open);
+ }
+ function close(){setMenu(false)}
+ menu.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='true'));
+ links.forEach(a=>a.addEventListener('click',close));
+ document.addEventListener('pointerdown',e=>{if(!header.contains(e.target))close()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){close();menu.focus()}});
+ if(media.addEventListener)media.addEventListener('change',close);else if(media.addListener)media.addListener(close);
+ menu.hidden=false;close();
+ const sections=links.map(a=>({a,section:document.getElementById(a.getAttribute('href').slice(1))})).filter(x=>x.section);
+ let pending=false;
+ function highlight(){pending=false;const limit=header.getBoundingClientRect().bottom+44;let current=null;for(const x of sections){if(x.section.getBoundingClientRect().top<=limit)current=x.a;}links.forEach(a=>{if(a===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});}
+ function schedule(){if(!pending){pending=true;requestAnimationFrame(highlight)}}
+ window.addEventListener('scroll',schedule,{passive:true});window.addEventListener('resize',schedule);schedule();
+}
 const print=document.getElementById('print-profile');print.hidden=false;print.addEventListener('click',()=>window.print());
 })();
 </script>
