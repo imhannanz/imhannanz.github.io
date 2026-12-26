@@ -79,15 +79,7 @@ main .section{position:relative}.section-no{color:#8b713d}.section-heading h2{fo
 .credential-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end;align-items:center}.preview-button{background:transparent;border:1px solid var(--line);color:var(--ink);padding:7px 10px;font-size:.76rem;font-weight:600;white-space:nowrap}.preview-button:hover{border-color:var(--gold)}.preview-button svg{vertical-align:middle;width:15px;height:17px;margin-right:6px}
 .certificate-dialog{width:min(940px,calc(100% - 28px));max-height:90dvh;background:var(--paper);color:var(--ink);border:1px solid var(--gold);padding:0;box-shadow:0 25px 100px #0007}.certificate-dialog::backdrop{background:#05111bdc;backdrop-filter:blur(3px)}.preview-header{display:flex;gap:20px;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}.preview-header h2{font-size:1.25rem}.preview-header button{background:transparent;color:var(--ink);border:1px solid var(--line);font-size:1.5rem;width:36px;height:36px;line-height:1}.preview-note{font-size:.78rem;color:var(--muted);padding:9px 20px}.certificate-dialog iframe{display:block;width:100%;height:min(56vh,570px);border:0;background:#e3e6e9}.preview-footer{display:flex;gap:10px;padding:13px 20px;flex-wrap:wrap}
 .contact-extra{border-top:1px solid #ffffff24;margin-top:34px;padding-top:26px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px}.message-panel form{display:grid;gap:12px;margin-top:14px}.message-panel label{display:grid;gap:5px;font-size:.76rem;color:#d8e2e7}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.message-panel input,.message-panel textarea{font:inherit;font-size:.85rem;min-width:0;width:100%;padding:10px 11px;background:#ffffff0b;color:white;border:1px solid #aebdc456;border-radius:2px}.message-panel textarea{resize:vertical}.message-panel input::placeholder,.message-panel textarea::placeholder{color:#a6b5bf}.message-panel .button{justify-self:start}.contact-band .form-note{font-size:.72rem;color:#b6c7cf}.qr-frame{display:inline-flex;margin:14px 0 8px;border:1px solid #b8a06e;padding:7px;background:white}.share-panel .text-link{display:block;color:#e9d5a6}.copy-link{display:block;color:#e9d5a6;background:transparent;border:0;border-bottom:1px solid #a1844b;padding:6px 0;font-size:.78rem;margin-top:7px}
-.cv-card{border:1px solid var(--line);background:var(--paper);padding:22px}
-.cv-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:22px;flex-wrap:wrap}
-.cv-card h3{font-size:1.35rem;margin:5px 0 8px;color:var(--ink)}
-.cv-meta{font-size:.8rem;color:var(--muted)}
-.cv-actions{display:flex;gap:10px;flex-wrap:wrap}
-.cv-preview-frame{display:block;width:100%;height:680px;margin-top:22px;border:1px solid var(--line);background:#fff}
-.cv-fallback{font-size:.8rem;color:var(--muted);margin-top:10px}
-.cv-fallback a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
-@media(max-width:560px){.cv-card{padding:15px}.cv-preview-frame{height:560px}.cv-actions{width:100%}.cv-actions .button{flex:1}}
+.cv-actions{width:100%}.cv-actions .button{flex:1}}
 .message-panel h3{font:1.45rem/1.25 var(--serif);color:var(--ink);margin:0 0 7px}
 .form-honeypot{position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important}
 .message-panel input:focus,.message-panel textarea:focus{outline:2px solid var(--gold);outline-offset:2px}
@@ -425,7 +417,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 <nav class="wrap nav-shell" aria-label="Main navigation">
 <a class="brand" href="#top"><span class="monogram" aria-hidden="true">HZ</span><span class="brand-name">Hannan Zafar<span class="brand-caption">Academic portfolio</span></span></a>
 <button type="button" class="mobile-menu" id="mobile-menu" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav" hidden><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path class="menu-bars" d="M4 6h16M4 12h16M4 18h16"/><path class="menu-cross" d="m6 6 12 12M18 6 6 18"/></svg></button><ul class="nav-links" id="main-nav">
-<li><a href="#about">About</a></li><li><a href="#research">Research</a></li><li><a href="#education">Education</a></li><li><a href="#cv">CV</a></li><li><a href="#experience">Experience</a></li><li><a href="#certifications">Credentials</a></li><li><a href="#institutions">Institutions</a></li><li><a href="#workshops">Workshops</a></li><li><a href="#contact">Contact</a></li>
+<li><a href="#about">About</a></li><li><a href="#research">Research</a></li><li><a href="#education">Education</a></li><li><a href="#experience">Experience</a></li><li><a href="#certifications">Credentials</a></li><li><a href="#institutions">Institutions</a></li><li><a href="#workshops">Workshops</a></li><li><a href="#contact">Contact</a></li>
 </ul><a class="nav-cv" href="Hannan_Zafar_CV_2026_Updated.pdf" download="Hannan-Zafar-CV.pdf" aria-label="Download CV"><span class="cv-full">Download CV</span><span class="cv-short" aria-hidden="true">CV</span> <span aria-hidden="true">↓</span></a>
 <button type="button" class="theme-switch" id="theme-switch" aria-label="Change theme" hidden><span aria-hidden="true">◐</span> <span id="theme-label">Auto</span></button>
 </nav><div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
@@ -483,19 +475,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 <section class="section" id="education" aria-labelledby="education-title">
 <div class="section-heading"><div><h2 id="education-title">Education</h2></div></div>
 <div class="section-body"><article class="education-row"><p class="period">2022–2026</p><div><h3>BS International Relations</h3><p>Mirpur University of Science and Technology (MUST), Mirpur, AJK</p></div></article></div>
-</section>
-<section class="section cv-section" id="cv" aria-labelledby="cv-title">
-<div class="section-heading"><div><h2 id="cv-title">Curriculum Vitae</h2><p class="muted">A concise overview of my academic background, research interests, experience and professional development.</p></div></div>
-<div class="section-body">
-<div class="cv-card">
-<div class="cv-card-head">
-<div><p class="eyebrow">Professional profile · PDF</p><h3>Hannan Zafar — Curriculum Vitae</h3><p class="cv-meta">2026 edition <span aria-hidden="true">·</span> Updated December 2026 <span aria-hidden="true">·</span> PDF</p></div>
-<div class="cv-actions"><a class="button primary" href="Hannan_Zafar_CV_2026_Updated.pdf" target="_blank" rel="noopener">View full CV <span aria-hidden="true">↗</span></a><a class="button secondary" href="Hannan_Zafar_CV_2026_Updated.pdf" download="Hannan-Zafar-CV.pdf">Download PDF <span aria-hidden="true">↓</span></a></div>
-</div>
-<iframe class="cv-preview-frame" src="Hannan_Zafar_CV_2026_Updated.pdf#view=FitH" title="Preview of Hannan Zafar's curriculum vitae" loading="lazy"></iframe>
-<p class="cv-fallback">If the preview does not appear in your browser, <a href="Hannan_Zafar_CV_2026_Updated.pdf" target="_blank" rel="noopener">open the CV in a new tab</a> or use the Download PDF option above.</p>
-</div>
-</div>
 </section>
 <section class="section" id="experience" aria-labelledby="experience-title">
 <div class="section-heading"><div><h2 id="experience-title">Experience &amp; leadership</h2><p class="muted">Research, youth engagement and community-focused initiatives.</p></div></div>
